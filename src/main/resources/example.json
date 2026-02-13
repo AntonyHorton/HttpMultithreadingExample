@@ -1,0 +1,19 @@
+{
+  "site":"www.google.com",
+  "address": {
+    "streetAddress": "1600 Amphitheatre Parkway Mountain View, CA 94043",
+    "city": "USA"
+  },
+  "courses": [
+    {
+      "id": "01",
+      "name": "Java Core",
+      "duration": "2 months"
+    },
+    {
+      "id": "02",
+      "name": "Java EE",
+      "duration": "2 months"
+    }
+  ]
+}
